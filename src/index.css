@@ -1,0 +1,237 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background: #f0f4ff;
+  color: #1a1a1a;
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+/* Full-Screen Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  transition: background 0.4s;
+}
+
+body.dark .container {
+  background: #1e1e1e;
+}
+
+/* Header - Gradient */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.header button {
+  background: rgba(255,255,255,0.9);
+  color: #2575fc;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.header button:hover {
+  background: rgba(255,255,255,1);
+  transform: scale(1.05);
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.form input:focus {
+  border-color: #6a11cb;
+  outline: none;
+  box-shadow: 0 0 8px rgba(106,17,203,0.3);
+}
+
+.form button {
+  padding: 12px 25px;
+  background: #2575fc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #1856c0;
+  transform: scale(1.03);
+}
+
+/* Search & Filter */
+.search, select {
+  padding: 10px 14px;
+  margin-right: 10px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.search:focus, select:focus {
+  border-color: #6a11cb;
+  outline: none;
+  box-shadow: 0 0 6px rgba(106,17,203,0.2);
+}
+
+/* Export Button */
+button.export {
+  background: #00c3a7;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.export:hover {
+  background: #009b84;
+  transform: scale(1.05);
+}
+
+/* Student Cards Grid */
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Student Card - Gradient & Shadow */
+.card {
+  background: linear-gradient(145deg, #ffffff, #e6f0ff);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+body.dark .card {
+  background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #2575fc;
+}
+
+body.dark .card h3 {
+  color: #6a11cb;
+}
+
+.card p {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* Delete Button */
+.card button {
+  margin-top: 10px;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #d9363e;
+  transform: scale(1.05);
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal-content {
+  background:white;
+  padding:30px;
+  border-radius: 20px;
+  width: 380px;
+  max-width: 90%;
+  text-align: center;
+  transition: 0.4s;
+}
+
+body.dark .modal-content {
+  background: #2c2c2c;
+  color: white;
+}
+
+.modal-content button {
+  margin-top: 20px;
+  background: #2575fc;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #1856c0;
+  transform: scale(1.05);
+}
